@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Zipp</string>
+    <style name="Theme.LinkToQr" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">#FFF9EF</item>
+        <item name="android:colorAccent">#6246D9</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>
